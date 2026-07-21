@@ -49,8 +49,8 @@ document.addEventListener("DOMContentLoaded", () => {
     const emailField = document.getElementById("emailField");
     const phoneField = document.getElementById("phoneField");
 
-    const emailAddress = document.getElementById("emailAddress");
-    const phoneNumber = document.getElementById("phoneNumber");
+    const emailAddress = document.getElementById("email");
+    const phoneNumber = document.getElementById("phone");
 
     const submitButton = document.getElementById("submitButton");
     const formStatus = document.getElementById("formStatus");
@@ -83,6 +83,11 @@ document.addEventListener("DOMContentLoaded", () => {
 
         updateSubmitButton();
     }
+
+    emailOption.addEventListener("change", showSelectedContactField);
+    phoneOption.addEventListener("change", showSelectedContactField);
+    
+    showSelectedContactField();
 
 
     function updateSubmitButton() {
