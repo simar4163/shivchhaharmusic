@@ -7,7 +7,10 @@
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Gallery | Shiv Chhahar</title>
+    <title>Gallery | Shiv Chhahar Music</title>
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
     <link rel="stylesheet" href="style.css">
 
@@ -21,7 +24,7 @@
         Shiv Chhahar
     </a>
 
-    <ul class="nav-links">
+    <ul class="nav-links" id="navLinks">
 
         <li><a href="index.html">Home</a></li>
 
@@ -34,6 +37,13 @@
         <li><a href="contact.html">Contact</a></li>
 
     </ul>
+    <button
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Open navigation menu"
+        >
+        <i class="fa-solid fa-bars"></i>
+    </button>
 
 </nav>
 
@@ -57,51 +67,79 @@
 
 <section class="section">
 
-    <div class="gallery-grid">
+ <div class="gallery-grid">
 
+    <div class="gallery-item">
         <img src="images/shiv1.jpeg" alt="Shiv Chhahar">
-
-        <img src="images/shiv2.jpeg" alt="Shiv Chhahar">
-
-        <img src="images/shiv3.jpeg" alt="Shiv Chhahar">
-
-        <img src="images/shiv4.jpeg" alt="Shiv Chhahar">
-
-        <img src="images/shiv5.jpeg" alt="Shiv Chhahar">
-
-        <img src="images/shiv1.jpeg" alt="Shiv Chhahar">
-
-        <img src="images/shiv2.jpeg" alt="Shiv Chhahar">
-
-        <img src="images/shiv3.jpeg" alt="Shiv Chhahar">
-
     </div>
+
+    <div class="gallery-item">
+        <img src="images/shiv2.jpeg" alt="Shiv Chhahar">
+    </div>
+
+    <div class="gallery-item">
+        <img src="images/shiv3.jpeg" alt="Shiv Chhahar">
+    </div>
+
+    <div class="gallery-item">
+        <img src="images/shiv4.jpeg" alt="Shiv Chhahar">
+    </div>
+
+    <div class="gallery-item">
+        <img src="images/shiv5.jpeg" alt="Shiv Chhahar">
+    </div>
+
+ </div>
+        
 
 </section>
 
 </main>
 
-<div class="lightbox" id="lightbox">
 
-    <span class="close">&times;</span>
+    <footer class="footer">
 
-    <img id="lightbox-img" src="" alt="Gallery Image">
+        <div class="footer-social">
 
-</div>
+        <a href="https://www.instagram.com/shivchhaharmusic?igsh=cmUydmFuY2FjeXli"
+            target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <i class="fa-brands fa-instagram"></i>
+        </a>
 
-<footer>
+        <a href="https://www.facebook.com/share/18nL64F7Rn/?mibextid=wwXIfr"
+            target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+            <i class="fa-brands fa-facebook-f"></i>
+        </a>
 
-    <p>
-        Every journey begins with a single note.
-    </p>
+        <a href="https://www.tiktok.com/@shiv_chhahar?_r=1&_t=ZS-98DitIGiQVA"
+            target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+            <i class="fa-brands fa-tiktok"></i>
+        </a>
 
-    <p>
-        © 2026 Shiv Chhahar Music. All Rights Reserved.
-    </p>
+        <a href="https://youtube.com/@shivchhahar1552?si=1btAGq5-Tc3GCchJ"
+            target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+            <i class="fa-brands fa-youtube"></i>
+        </a>
 
-</footer>
+        <a href="https://wa.me/61424343765"
+            target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+            <i class="fa-brands fa-whatsapp"></i>
+        </a>
 
-<script src="script.js"></script>
+        </div>
+
+        <p class="footer-quote">
+            Every journey begins with a single note.
+        </p>
+
+        <p class="footer-copy">
+            © 2026 Shiv Chhahar Music. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
 
 </body>
 

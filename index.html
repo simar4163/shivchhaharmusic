@@ -26,74 +26,86 @@
 
 <body>
 
+    <!-- NAVBAR -->
+
     <nav class="navbar">
 
         <a href="index.html" class="logo">
             Shiv Chhahar
         </a>
 
-        <ul class="nav-links">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="music.html">Music</a></li>
-            <li><a href="gallery.html">Gallery</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="contact.html">Contact</a></li>
+        <ul class="nav-links" id="navLinks">
+
+            <li>
+                <a href="index.html" class="active">
+                    Home
+                </a>
+            </li>
+
+            <li>
+                <a href="music.html">
+                    Music
+                </a>
+            </li>
+
+            <li>
+                <a href="gallery.html">
+                    Gallery
+                </a>
+            </li>
+
+            <li>
+                <a href="about.html">
+                    About
+                </a>
+            </li>
+
+            <li>
+                <a href="contact.html">
+                    Contact
+                </a>
+            </li>
+
         </ul>
+        <button class="menu-toggle" id="menuToggle"><i class="fa-solid fa-bars"></i></button>
 
     </nav>
+
 
     <main>
 
         <!-- HERO SECTION -->
 
-        <section
-            class="single-photo-hero"
-            style="background-image:
-            linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.82)),
-            url('./images/shiv1.jpeg');"
-        >
+        <section class="home-hero">
 
-            <div class="single-hero-content">
+            <div class="home-hero-background"></div>
 
-                <div class="single-hero-text">
+            <div class="home-hero-inner">
 
-                    <p class="hero-label">
+                <div class="home-hero-text">
+
+                    <p class="home-hero-label">
                         OFFICIAL ARTIST WEBSITE
                     </p>
 
                     <h1>
-                        SHIV CHHAHAR
+                        <span>SHIV</span>
+                        <span>CHHAHAR</span>
                     </h1>
 
-                    <p class="hero-subtitle">
+                    <p class="home-hero-tagline">
                         Music. Stories. Soul.
                     </p>
 
-                    <p class="hero-description">
-                        Discover the music, visuals and journey of Shiv Chhahar.
+                    <p class="home-hero-description">
+                        Discover the music, visuals and journey of
+                        Shiv Chhahar.
                     </p>
-
-                    <div class="hero-buttons">
-
-                        <a
-                            href="music.html"
-                            class="button primary-button"
-                        >
-                            Listen Now
-                        </a>
-
-                        <a
-                            href="videos.html"
-                            class="button secondary-button"
-                        >
-                            Watch Videos
-                        </a>
-
-                    </div>
 
                 </div>
 
-                <div class="single-hero-photo">
+
+                <div class="home-hero-image">
 
                     <img
                         src="./images/shiv1.jpeg"
@@ -106,14 +118,15 @@
 
         </section>
 
-        <!-- FAVOURITES SECTION -->
 
-        <section class="section" id="featured-music">
+        <!-- FEATURED MUSIC -->
 
-            <div class="section-heading">
+        <section class="home-section featured-section">
+
+            <div class="home-section-heading">
 
                 <p>
-                    Favourites of Shiv
+                    FAVOURITES OF SHIV
                 </p>
 
                 <h2>
@@ -122,78 +135,77 @@
 
             </div>
 
-            <div class="song-list">
+
+            <div class="featured-song-grid">
+
+                <!-- FIRST SONG -->
 
                 <a
-                    href="https://youtu.be/yZ3uQBUeAIs"
+                    href="https://youtu.be/v7uHGt8S1Ns?si=jE-7-uSlYFuQP4hJ"
                     target="_blank"
                     rel="noopener noreferrer"
-                    class="song-card"
+                    class="featured-song-card"
                 >
 
-                    <div class="song-info">
+                    <div class="featured-song-content">
 
-                        <h3>
-                            Add Song Title Here
-                        </h3>
-
-                        <p>
-                            Official Release
+                        <p class="song-number">
+                            01
                         </p>
 
+                        <div class="featured-song-details">
+
+                            <h3>
+                                Residence
+                            </h3>
+
+                            <p>
+                                Official Release
+                            </p>
+
+                        </div>
+
                     </div>
 
-                    <div class="play-button">
-                        ▶
-                    </div>
+                    <span class="featured-play-icon">
+                        <i class="fa-solid fa-play"></i>
+                    </span>
 
                 </a>
 
+
+                <!-- SECOND SONG -->
+
                 <a
-                    href="PASTE-SECOND-SONG-LINK-HERE"
+                    href="https://youtu.be/QYUTaaJCdlw?si=eY-p2XdZ6kBPfXPk"
                     target="_blank"
                     rel="noopener noreferrer"
-                    class="song-card"
+                    class="featured-song-card"
                 >
 
-                    <div class="song-info">
+                    <div class="featured-song-content">
 
-                        <h3>
-                            Add Second Song Title
-                        </h3>
-
-                        <p>
-                            Featured Track
+                        <p class="song-number">
+                            02
                         </p>
 
-                    </div>
+                        <div class="featured-song-details">
 
-                    <div class="play-button">
-                        ▶
-                    </div>
+                            <h3>
+                                Befikri
+                            </h3>
 
-                </a>
+                            <p>
+                                Featured Track
+                            </p>
 
-                <a
-                    href="music.html"
-                    class="song-card"
-                >
-
-                    <div class="song-info">
-
-                        <h3>
-                            Explore All Music
-                        </h3>
-
-                        <p>
-                            View Shiv’s complete music collection.
-                        </p>
+                        </div>
 
                     </div>
 
-                    <div class="play-button">
-                        →
-                    </div>
+                    <span class="featured-play-icon">
+                        <i class="fa-solid fa-play"></i>
+                    </span>
 
                 </a>
 
@@ -201,14 +213,15 @@
 
         </section>
 
-        <!-- COMING SOON SECTION -->
 
-        <section class="section dark-section" id="coming-soon">
+        <!-- COMING SOON -->
 
-            <div class="section-heading">
+        <section class="home-section coming-soon-section">
+
+            <div class="home-section-heading">
 
                 <p>
-                    Something Beautiful Is Coming
+                    SOMETHING BEAUTIFUL IS COMING
                 </p>
 
                 <h2>
@@ -217,9 +230,10 @@
 
             </div>
 
-            <div class="music-card">
 
-                <div class="music-cover">
+            <div class="coming-soon-card">
+
+                <div class="coming-soon-image">
 
                     <img
                         src="./images/shiv3.jpeg"
@@ -228,9 +242,10 @@
 
                 </div>
 
-                <div class="music-info">
 
-                    <p class="small-text">
+                <div class="coming-soon-content">
+
+                    <p class="coming-soon-label">
                         UPCOMING RELEASE
                     </p>
 
@@ -238,17 +253,10 @@
                         New Music On The Way
                     </h3>
 
-                    <p>
+                    <p class="coming-soon-description">
                         New sounds, stories and visuals are coming soon.
                         Stay connected for Shiv Chhahar’s next release.
                     </p>
-
-                    <a
-                        href="music.html"
-                        class="button primary-button coming-soon-button"
-                    >
-                        Explore Music
-                    </a>
 
                 </div>
 
@@ -256,14 +264,15 @@
 
         </section>
 
-        <!-- MOMENTS IN MOTION -->
 
-        <section class="section" id="moments-in-motion">
+        <!-- OFFICIAL VIDEO -->
 
-            <div class="section-heading">
+        <section class="home-section official-video-section">
+
+            <div class="home-section-heading">
 
                 <p>
-                    Moments in Motion
+                    MOMENTS IN MOTION
                 </p>
 
                 <h2>
@@ -272,25 +281,22 @@
 
             </div>
 
-            <div class="video-container">
 
-                <iframe
-                    src="https://www.youtube.com/embed/yZ3uQBUeAIs"
-                    title="Shiv Chhahar Official Video"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                    allowfullscreen
-                >
-                </iframe>
+            <div class="official-video-container">
 
-            </div>
+                <a href="https://youtu.be/yZ3uQBUeAIs?si=Z4fytrd148rd9-NA"
+                    target="_blank"
+                    class="video-card">
 
-            <div class="section-button-wrap">
+                    <img
+                        src="images/VC1.jpeg"
+                        alt="Official Music Video"
+                    >
 
-                <a
-                    href="videos.html"
-                    class="button secondary-button"
-                >
-                    View All Videos
+                    <div class="play-overlay">
+                        <i class="fa-solid fa-play"></i>
+                    </div>
+
                 </a>
 
             </div>
@@ -299,17 +305,70 @@
 
     </main>
 
-    <footer>
 
-        <p>
+    <!-- SAME FOOTER AS OTHER PAGES -->
+
+    <footer class="footer">
+
+        <div class="footer-social">
+
+            <a
+                href="https://www.instagram.com/shivchhaharmusic?igsh=cmUydmFuY2FjeXli"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram"
+            >
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+
+            <a
+                href="https://www.facebook.com/share/18nL64F7Rn/?mibextid=wwXIfr"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Facebook"
+            >
+                <i class="fa-brands fa-facebook-f"></i>
+            </a>
+
+            <a
+                href="https://www.tiktok.com/@shiv_chhahar?_r=1&_t=ZS-98DitIGiQVA"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="TikTok"
+            >
+                <i class="fa-brands fa-tiktok"></i>
+            </a>
+
+            <a
+                href="https://youtube.com/@shivchhahar1552?si=1btAGq5-Tc3GCchJ"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="YouTube"
+            >
+                <i class="fa-brands fa-youtube"></i>
+            </a>
+
+            <a
+                href="https://wa.me/61424343765"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="WhatsApp"
+            >
+                <i class="fa-brands fa-whatsapp"></i>
+            </a>
+
+        </div>
+
+        <p class="footer-quote">
             Every journey begins with a single note.
         </p>
 
-        <p>
+        <p class="footer-copy">
             © 2026 Shiv Chhahar Music. All Rights Reserved.
         </p>
 
     </footer>
+
 
     <script src="script.js"></script>
 
